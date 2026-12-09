@@ -4,9 +4,9 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="SonarAnalyzer.CSharp" Version="10.35.0.4138" />
+    <PackageVersion Include="SonarAnalyzer.CSharp" Version="10.38.0.16364" />
     <PackageVersion Include="Figgle.Fonts" Version="0.6.6" />
-    <PackageVersion Include="Serilog" Version="4.4.0" />
+    <PackageVersion Include="Serilog" Version="4.4.2" />
     <PackageVersion Include="WebSystemTools.ApiExceptionHandler" Version="1.0.9832.26023" />
     <PackageVersion Include="WebSystemTools.SerilogLogger" Version="1.0.9832.26023" />
     <PackageVersion Include="WebSystemTools.StaticFilesTools" Version="1.0.9832.26023" />
